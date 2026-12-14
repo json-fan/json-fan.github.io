@@ -4,19 +4,13 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at ...
+Hey there! I'm Jason and am currently a Computer Science and Informatics PhD student at Emory University. I have the pleasure of being advised by [Dr. Joyce Ho](https://joyceho.github.io/). My primary research focus is AI for healthcare, with an emphasis on system-building and Human-Computer Interaction (HCI). In particular, I am interested in how we can safely and effectively use language models in real-world healthcare settings, where incorrect outputs and responses can directly impact patient outcomes. Currently, I am exploring the effectiveness of persona-based adaptation for cultural personalization of LLM-based systems.
 
-## Research Interests
-
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
+Before starting my PhD program, I received my M.S. in Computer Science from the UC Irvine (Zot! Zot! Zot!) and my B.S. in Computer Science from the University of Georgia (Go Dawgs!).
 
 ## News
 
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
+- **[Mar. 2026]** Our short paper about persona-based adaptation of diabetes prevention MCQs is accepted to IEEE ICHI 2026.
 
 {% include_relative _includes/publications.md %}
 

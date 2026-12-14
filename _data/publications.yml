@@ -1,22 +1,15 @@
 main:
-
-  - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
-    authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
-    conference_short: MICCAI
-    conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2023.
-    pdf: https://arxiv.org/pdf/2306.00988.pdf
-    code: https://github.com/MrGiovanni/ContinualLearning
-    bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/teaser_example_2.png
-    notes: Early Accept
-
-  - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-    authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-    conference_short: CVPR
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf: https://arxiv.org/pdf/2002.10211.pdf
-    code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
+  - title: "Persona-Guided LLM Adaptation for Culturally Personalized Diabetes Prevention MCQs"
+    authors: <strong>Jason Fan</strong>, Chase M. Fensore, Jacob Shtulman, Rima Pai, Dewan Muhammad Shoaib, Megha Shah, Joyce C. Ho
+    conference_short: ICHI
+    conference: IEEE 14th International Conference on Healthcare Informatics <strong>(ICHI)</strong>, 2026.
+    pdf: ./assets/files/2026122286.pdf
+    image: ./assets/img/ichi_2026.png
     notes: Oral Presentation
-    image: ./assets/img/teaser_example.png
+
+  - title: "How Fine-Grained Should a RAG Benchmark Be? A Hierarchical Framework for Synthetic Question Generation"
+    authors: Chase M. Fensore, Kaustubh Dhole, <strong>Jason Fan</strong>, Eugene Agichtein, Joyce C. Ho
+    conference_short: SIGIR
+    conference: International ACM SIGIR Conference on Research and Development in Information Retrieval <strong>(SIGIR)</strong>, 2026.
+    pdf: https://arxiv.org/pdf/2606.12789
+    image: ./assets/img/sigir_2026.png

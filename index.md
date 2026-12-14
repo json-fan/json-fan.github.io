@@ -4,14 +4,10 @@ layout: homepage
 
 ## About Me
 
-Hey there! I'm Jason and am currently a Computer Science and Informatics PhD student at Emory University. I have the pleasure of being advised by [Dr. Joyce Ho](https://joyceho.github.io/). My primary research focus is AI for healthcare, with an emphasis on system-building and Human-Computer Interaction (HCI). In particular, I am interested in how we can safely and effectively use language models in real-world healthcare settings, where incorrect outputs and responses can directly impact patient outcomes. Currently, I am exploring the effectiveness of persona-based adaptation for cultural personalization of LLM-based systems.
+Hey there! I'm Jason, a PhD student in Computer Science at Emory University, where I'm fortunate to be advised by [Dr. Joyce Ho](https://joyceho.github.io/) and supported by the NSF CSGrad4US Fellowship. My research sits at the intersection of artificial intelligence, human-computer interaction, and health informatics, focusing on personalizing large language models for digital health interventions.
 
-Before starting my PhD program, I received my M.S. in Computer Science from the UC Irvine (Zot! Zot! Zot!) and my B.S. in Computer Science from the University of Georgia (Go Dawgs!).
+I'm also interested in designing and evaluating reliable agentic workflows for healthcare tasks. When I'm not working, you can usually catch me playing tennis, trying tasty seasonal drinks at cafes, or playing an assortment of video games (currently GTA VI).
 
-## News
-
-- **[Mar. 2026]** Our short paper about persona-based adaptation of diabetes prevention MCQs is accepted to IEEE ICHI 2026.
+Before joining Emory, I completed my master's at UC Irvine and my bachelor's at the University of Georgia (go dawgs!).
 
 {% include_relative _includes/publications.md %}
-
-{% include_relative _includes/services.md %}

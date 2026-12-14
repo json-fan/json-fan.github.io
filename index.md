@@ -10,6 +10,6 @@ I'm also interested in designing and evaluating reliable agentic workflows for h
 
 Before joining Emory, I completed my master's at UC Irvine and my bachelor's at the University of Georgia (go dawgs!).
 
-<!--
+{% comment %}
 {% include_relative _includes/publications.md %}
--->
+{% endcomment %}
